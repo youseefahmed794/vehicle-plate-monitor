@@ -4,8 +4,7 @@
 from importlib import import_module
 
 __version__ = "1.0.0"
-# Historical attribution retained from the original package.
-__author__ = "Aitech"
+__author__ = "youseefahmed794"
 __all__ = ["LicensePlateDetector", "PlateOCRProcessor"]
 
 
