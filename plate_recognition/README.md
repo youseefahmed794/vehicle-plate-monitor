@@ -36,7 +36,6 @@ is made. These reference APIs are for separate integration work only.
 
 First-party source is **AGPL-3.0-only**; see [LICENSE](../LICENSE),
 [credits](../CREDITS.md) and [third-party notices](../THIRD_PARTY_NOTICES.md).
-Historical package author metadata remains intact. The author confirmed ownership
-of the first-party work, including material associated with their former
-`aitechapps` account. Dependencies retain their own terms. No model/data license
+Created and maintained by [youseefahmed794](https://github.com/youseefahmed794).
+Dependencies retain their own terms. No model/data license
 or Enterprise entitlement is included.
