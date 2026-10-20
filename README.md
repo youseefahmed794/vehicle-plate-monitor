@@ -112,10 +112,8 @@ licensed under **GNU Affero General Public License version 3 only**
 (SPDX: `AGPL-3.0-only`), with no warranty. See [LICENSE](LICENSE) for the complete
 terms and [third-party notices](THIRD_PARTY_NOTICES.md) for dependency terms.
 
-The author has confirmed that all first-party source is their own work and that
-`aitechapps` was their earlier account. Historical `Aitech`/AiTech attribution is
-preserved; this snapshot's license does not rewrite old repositories or history.
-No Enterprise licensing entitlement is asserted.
+Created and maintained by [youseefahmed794](https://github.com/youseefahmed794).
+Third-party dependencies retain their own licenses.
 
 This repository publishes source only. It contains no vendored dependencies,
 model weights, training assets, private media or databases. The licensing review
