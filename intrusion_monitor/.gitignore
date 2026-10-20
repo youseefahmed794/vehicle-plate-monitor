@@ -1,0 +1,7 @@
+# Additional local-only files
+config.py
+.env
+.env.*
+data/
+__pycache__/
+*.py[cod]

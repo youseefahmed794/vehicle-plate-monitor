@@ -1,0 +1,7 @@
+# Direct CPU-demo versions validated on Linux/Python 3.12.
+# A complete transitive lock and other platforms are not certified.
+torch==2.14.1
+torchvision==0.29.1
+ultralytics==8.4.182
+numpy==2.5.2
+opencv-python==5.0.0.93

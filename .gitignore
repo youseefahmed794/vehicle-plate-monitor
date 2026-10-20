@@ -1,0 +1,45 @@
+# Private configuration and credentials
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+.netrc
+.pypirc
+.npmrc
+credentials
+credentials.*
+**/config.py
+
+# User data, models, and generated results
+**/data/
+*.pt
+*.onnx
+*.pdmodel
+*.pdiparams
+*.db
+*.sqlite
+*.sqlite3
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.log
+demo-output/
+
+# Environments and build/test artifacts
+.venv/
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+dist/
+*.egg-info/
