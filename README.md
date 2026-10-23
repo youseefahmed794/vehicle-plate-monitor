@@ -1,7 +1,7 @@
 # Vehicle Plate Monitor
 
-A source-only candidate for local CPU vehicle/plate-box detection on images and
-videos you supply. No model, dataset, media, database, camera account, credential,
+A project for local CPU vehicle/plate-box detection on images and
+videos you supply. No model, dataset, database, camera account, credential,
 or original Git history is included. First-party source is licensed under
 **AGPL-3.0-only**; see [LICENSE](LICENSE). Third-party dependencies retain their
 own notices and terms.
@@ -115,8 +115,9 @@ terms and [third-party notices](THIRD_PARTY_NOTICES.md) for dependency terms.
 Created and maintained by [youseefahmed794](https://github.com/youseefahmed794).
 Third-party dependencies retain their own licenses.
 
-This repository publishes source only. It contains no vendored dependencies,
-model weights, training assets, private media or databases. The licensing review
+This repository publishes application source and an explicitly licensed public
+[portfolio demonstration](portfolio/night-traffic/README.md). It contains no
+vendored dependencies, model weights, training assets, private media or databases. The licensing review
 covers the source integration with the inspected dependencies, not redistribution
 of their compiled wheels or external assets. Users must obtain appropriate
 rights for the weights and media they supply. If you distribute modified software

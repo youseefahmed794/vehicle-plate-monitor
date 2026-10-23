@@ -1,0 +1,14 @@
+{
+  "model": "Ultralytics YOLO11n COCO detection",
+  "download_source": "https://github.com/ultralytics/assets/releases/download/v8.3.0/yolo11n.pt",
+  "documentation": "https://docs.ultralytics.com/models/yolo11/",
+  "license": "AGPL-3.0 (open-source route)",
+  "license_reference": "https://docs.ultralytics.com/models/yolo11/#citations-and-acknowledgments",
+  "download_date": "2026-10-23",
+  "local_filename": "yolo11n-official.pt",
+  "bytes": 5613764,
+  "sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+  "verification": "SHA-256 computed locally after HTTPS download from official Ultralytics release; not an upstream signed checksum.",
+  "publication": "Weights kept local; excluded from publication.",
+  "source_commit": "4e887970159b732998fdd4efefa671fb95a51333"
+}

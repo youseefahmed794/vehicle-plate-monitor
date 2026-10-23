@@ -1,0 +1,28 @@
+{
+  "decoded_frames": 372,
+  "fps": 24.0,
+  "seconds": 15.5,
+  "size": [
+    1280,
+    840
+  ],
+  "screenshots_zero_based_frames": [
+    144,
+    180
+  ],
+  "screenshot_seconds": [
+    6.0,
+    7.5
+  ],
+  "summary_unmodified": true,
+  "source_sha256": "f15a2299b70fe4f43b87e411ccc05641d34e4dd74139c3247acf61f630e3b3c0",
+  "prepared_input_sha256": "50bf556c00a39efc12ddfe276c3729475b753cb815cc5823bf1496b4d100ebb3",
+  "artifacts_sha256": {
+    "screenshot-02.jpg": "02f7b71e8eedbaa84519b5152a5800f90565cddd995e115b566224d20c617e86",
+    "model-provenance.json": "5d64174839f1c33242fa10cd3d82104f0f409a86ed4008ff76626098cb46237f",
+    "README.md": "9ab713a58e41f3f64b5ec1e1d0b95286a4fe14f836d55e111e053442aba46bc8",
+    "vehicle-demo.mp4": "d049caaef13bc09c01858204fa536c00c19295cef220056b84d8f5b44481cf90",
+    "screenshot-01.jpg": "1c4549bad5e641a0d4462e81b008253de3497358b44a830649865e7dbf2628be",
+    "summary.json": "fb423a968ac6e636e2e06f902a63f6e3a3f602447ff1e1e7bdf0f9a47d4c9792"
+  }
+}

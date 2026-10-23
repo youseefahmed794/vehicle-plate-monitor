@@ -1,0 +1,35 @@
+{
+  "status": "completed",
+  "input_type": "video",
+  "kind": "vehicle",
+  "ocr": "not run",
+  "notifications": "disabled",
+  "database": "disabled",
+  "network": "disabled",
+  "confidence": 0.25,
+  "image_size": 640,
+  "frame_scale": 1.0,
+  "device": "cpu",
+  "output_verification": {
+    "decoded_frames": 372,
+    "width": 1280,
+    "height": 720,
+    "fps": 24.0
+  },
+  "processed_frames": 372,
+  "detection_count": 1008,
+  "class_id_counts": {
+    "2": 808,
+    "5": 5,
+    "3": 176,
+    "7": 19
+  },
+  "elapsed_seconds": 38.595,
+  "versions": {
+    "torch": "2.14.1+cpu",
+    "torchvision": "0.29.1+cpu",
+    "ultralytics": "8.4.182",
+    "numpy": "2.5.2",
+    "opencv-python": "5.0.0.93"
+  }
+}
