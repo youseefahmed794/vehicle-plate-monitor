@@ -76,7 +76,9 @@ PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=plate_recognition python -m plate_recogniti
 Every run creates a unique output directory containing `annotated.png` or
 `annotated.mp4` and `summary.json`. Saved media is reopened before success is
 reported; videos are decoded fully and checked for frame count, dimensions and
-FPS. A process killed during execution can leave an incomplete output; never
+finite positive FPS before completion. A nonfinite/invalid rate or empty
+saved frame is an output-verification failure, not a successful summary.
+A process killed during execution can leave an incomplete output; never
 assume that an existing file means completion.
 
 Counts are per-frame box observations, not unique vehicles or accuracy scores.
@@ -86,6 +88,15 @@ depth, not an OS sandbox, and cannot make untrusted weights safe. Output media
 is private by default and ignored by Git.
 
 ## Checks and scope
+
+Dependency-free output-integrity checks (mocked decoder/writer and no model):
+
+```bash
+python3.12 -I -B -m unittest discover -s tests -p test_output_integrity.py -v
+```
+
+These are control-flow tests for ordinary local media output, not real codec,
+model, OCR, performance or identity-recognition validation.
 
 ```bash
 python -m pip install pytest==7.4.4

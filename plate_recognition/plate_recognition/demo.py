@@ -17,16 +17,23 @@ VEHICLE_CLASSES = [2, 3, 5, 7]  # COCO car, motorcycle, bus, truck
 
 def verify_video(path, expected_frames, expected_size, expected_fps, cv2):
     """Decode every saved frame, rather than trusting the writer metadata."""
+    if not math.isfinite(expected_fps) or expected_fps <= 0:
+        raise ValueError("Expected output FPS must be finite and positive.")
     capture = cv2.VideoCapture(str(path))
     count = 0
     try:
         if not capture.isOpened():
             raise RuntimeError("Saved output could not be opened.")
         fps = float(capture.get(cv2.CAP_PROP_FPS))
+        # NaN would otherwise evade a numeric tolerance check and enter summary JSON.
+        if not math.isfinite(fps) or fps <= 0:
+            raise RuntimeError("Saved output FPS metadata must be finite and positive.")
         while True:
             ok, frame = capture.read()
             if not ok:
                 break
+            if frame is None or not getattr(frame, "size", 0) or len(getattr(frame, "shape", ())) < 2:
+                raise RuntimeError("Saved output contains an empty or malformed frame.")
             if (frame.shape[1], frame.shape[0]) != tuple(expected_size):
                 raise RuntimeError("Saved output dimensions do not match processed frames.")
             count += 1
